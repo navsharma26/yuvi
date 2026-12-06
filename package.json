@@ -1,0 +1,49 @@
+{
+  "name": "yubi-challenge-voice-safety",
+  "version": "1.0.0",
+  "description": "Yubi Engineering Campus Challenge — Problem 4: AI Voice Agent Safety & Invariant Verification Framework",
+  "type": "module",
+  "main": "dist/server/index.js",
+  "scripts": {
+    "build:server": "tsc -p tsconfig.server.json",
+    "build:client": "vite build",
+    "build": "npm run build:server && npm run build:client",
+    "start": "node dist/server/index.js",
+    "dev:server": "npm run build:server && node --watch dist/server/index.js",
+    "dev:client": "vite",
+    "test": "npm run build:server && node --test tests/*.test.js",
+    "bench": "npm run build:server && node dist/benchmark/runBenchmark.js",
+    "demo": "npm run build && node dist/benchmark/runBenchmark.js --quick && node dist/server/index.js"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "2.6.1",
+    "cors": "2.8.5",
+    "express": "4.21.2",
+    "lucide-react": "0.479.0",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "react-redux": "9.2.0",
+    "socket.io": "4.8.1",
+    "socket.io-client": "4.8.1",
+    "zod": "3.24.2"
+  },
+  "devDependencies": {
+    "@types/cors": "2.8.17",
+    "@types/express": "5.0.0",
+    "@types/node": "22.13.10",
+    "@types/react": "19.0.10",
+    "@types/react-dom": "19.0.4",
+    "@vitejs/plugin-react": "4.3.4",
+    "autoprefixer": "10.4.21",
+    "postcss": "8.5.3",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.8.2",
+    "vite": "6.2.2"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "browserslist": [
+    "defaults"
+  ]
+}
