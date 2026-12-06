@@ -2,7 +2,7 @@
 **Candidate Name:** Navneet Sharma  
 **Institution & Roll Identifier:** Vellore Institute of Technology, Bhopal | [ADD_COLLEGE_ROLL_NUMBER]  
 **GitHub Repository Link:** https://github.com/navsharma26/yubi-challenge-voice-safety  
-**Target Commit Hash:** [UPDATE_WITH_FINAL_GIT_SHA]
+**Target Commit Hash:** 0cdddace3ac0787ede3448f9d9c0dc39b22dcd43
 
 ---
 
